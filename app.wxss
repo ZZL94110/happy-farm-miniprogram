@@ -1,0 +1,27 @@
+/* app.wxss —— 全局样式 */
+page {
+  background: #f2f7e8;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #333;
+}
+
+/* 通用按钮 */
+.btn-primary {
+  background: #7cb342;
+  color: #fff;
+  border-radius: 24rpx;
+  font-size: 28rpx;
+}
+
+.btn-primary:active {
+  background: #689f38;
+}
+
+/* 卡片容器 */
+.card {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin: 20rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.06);
+}

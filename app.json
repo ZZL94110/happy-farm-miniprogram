@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "pages/farm/farm",
+    "pages/shop/shop"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#7cb342",
+    "navigationBarTitleText": "开心农场",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#888888",
+    "selectedColor": "#7cb342",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/farm/farm",
+        "text": "农场"
+      },
+      {
+        "pagePath": "pages/shop/shop",
+        "text": "商店"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
