@@ -1,0 +1,55 @@
+<!-- pages/farm/farm.wxml —— 农场主页 -->
+<view class="container">
+
+  <!-- 顶部信息栏：金币 -->
+  <view class="topbar">
+    <view class="coins">💰 金币：{{coins}}</view>
+    <view class="tip">点击田地进行种植 / 浇水 / 收获</view>
+  </view>
+
+  <!-- 田地网格 -->
+  <view class="plots">
+    <view
+      wx:for="{{plots}}"
+      wx:key="index"
+      class="plot {{plot.state}}"
+      bindtap="onTapPlot"
+      data-index="{{index}}"
+    >
+      <!-- 空地 -->
+      <view wx:if="{{plot.state === 'empty'}}" class="plot-inner">
+        <text class="plot-icon">🌱</text>
+        <text class="plot-label">空地</text>
+      </view>
+
+      <!-- 已种植未浇水 -->
+      <view wx:elif="{{plot.state === 'dry'}}" class="plot-inner">
+        <text class="plot-icon">{{cropIcon(plot.crop)}}</text>
+        <text class="plot-label">缺水 点击浇水</text>
+      </view>
+
+      <!-- 生长中（已浇水） -->
+      <view wx:elif="{{plot.state === 'growing'}}" class="plot-inner">
+        <text class="plot-icon">{{cropIcon(plot.crop)}}</text>
+        <text class="plot-label">生长中 {{plot.remain}}s</text>
+      </view>
+
+      <!-- 成熟可收获 -->
+      <view wx:elif="{{plot.state === 'ready'}}" class="plot-inner">
+        <text class="plot-icon">{{cropIcon(plot.crop)}}</text>
+        <text class="plot-label">成熟啦 点击收获</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 背包种子一览 -->
+  <view class="card bag">
+    <view class="bag-title">🎒 背包种子</view>
+    <view class="bag-list">
+      <view wx:for="{{seedList}}" wx:key="key" class="bag-item">
+        <text>{{item.icon}} {{item.name}} ×{{item.count}}</text>
+      </view>
+    </view>
+  </view>
+
+</view>

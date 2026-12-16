@@ -1,0 +1,91 @@
+/* pages/farm/farm.wxss —— 农场主页样式 */
+.container {
+  padding-bottom: 40rpx;
+}
+
+/* 顶部信息栏 */
+.topbar {
+  padding: 24rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.coins {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #e65100;
+}
+
+.tip {
+  font-size: 24rpx;
+  color: #777;
+}
+
+/* 田地网格：3 列 */
+.plots {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 20rpx;
+  justify-content: space-between;
+}
+
+.plot {
+  width: 30%;
+  height: 200rpx;
+  margin-bottom: 20rpx;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d7b899;
+}
+
+/* 不同状态配色 */
+.plot.dry {
+  background: #c9a17a;
+}
+
+.plot.growing {
+  background: #aed581;
+}
+
+.plot.ready {
+  background: #ffd54f;
+}
+
+.plot-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.plot-icon {
+  font-size: 56rpx;
+}
+
+.plot-label {
+  font-size: 22rpx;
+  color: #444;
+}
+
+/* 背包 */
+.bag-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-bottom: 16rpx;
+}
+
+.bag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20rpx;
+}
+
+.bag-item {
+  font-size: 26rpx;
+  background: #f1f8e9;
+  padding: 12rpx 20rpx;
+  border-radius: 16rpx;
+}
