@@ -1,0 +1,20 @@
+<!-- pages/shop/shop.wxml —— 种子商店 -->
+<view class="container">
+
+  <view class="topbar">
+    <view class="coins">💰 金币：{{coins}}</view>
+  </view>
+
+  <view class="card goods" wx:for="{{goodsList}}" wx:key="key">
+    <view class="goods-info">
+      <text class="goods-icon">{{item.icon}}</text>
+      <view class="goods-text">
+        <view class="goods-name">{{item.name}}</view>
+        <view class="goods-price">种子 {{item.seedPrice}} 金币 / 成品可卖 {{item.sellPrice}} 金币</view>
+        <view class="goods-time">生长约 {{item.growSeconds}} 秒</view>
+      </view>
+    </view>
+    <button class="buy-btn" bindtap="buySeed" data-key="{{item.key}}">购买种子</button>
+  </view>
+
+</view>

@@ -1,0 +1,56 @@
+/* pages/shop/shop.wxss */
+.container {
+  padding-bottom: 40rpx;
+}
+
+.topbar {
+  padding: 24rpx;
+}
+
+.coins {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #e65100;
+}
+
+.goods {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.goods-info {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.goods-icon {
+  font-size: 56rpx;
+}
+
+.goods-name {
+  font-size: 30rpx;
+  font-weight: bold;
+}
+
+.goods-price {
+  font-size: 24rpx;
+  color: #666;
+  margin-top: 6rpx;
+}
+
+.goods-time {
+  font-size: 24rpx;
+  color: #999;
+  margin-top: 4rpx;
+}
+
+.buy-btn {
+  background: #7cb342;
+  color: #fff;
+  font-size: 26rpx;
+  border-radius: 20rpx;
+  padding: 0 28rpx;
+  line-height: 64rpx;
+}
